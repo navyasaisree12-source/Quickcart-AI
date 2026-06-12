@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QuickCart AI - Catalog</title>
+
+<style>
+body{
+font-family:'Segoe UI',sans-serif;
+margin:0;
+background:#fffaf2;
+color:#333;
+}
+
+nav{
+background:#fff;
+padding:20px 40px;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#ff8c00;
+}
+
+.nav-links{
+display:flex;
+gap:25px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#ff8c00;
+font-size:18px;
+font-weight:600;
+}
+
+.nav-links a:hover{
+color:#ff6600;
+}
+
+.hero{
+padding:80px 20px;
+text-align:center;
+color:white;
+background:linear-gradient(-45deg,#ff9a00,#ffcc33,#ffb347,#ffd580);
+background-size:400% 400%;
+animation:move 8s ease infinite;
+}
+
+@keyframes move{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+.section{
+padding:30px 40px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+padding:20px;
+box-shadow:0 4px 12px rgba(0,0,0,.1);
+}
+
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+
+h2{
+color:#ff8c00;
+}
+
+button{
+background:#ff9800;
+color:white;
+border:none;
+padding:10px 18px;
+border-radius:25px;
+cursor:pointer;
+margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">🛒 QuickCart AI</div>
+
+<div class="nav-links">
+<a href="homepage.html">Home</a>
+<a href="cartpage.html">Cart</a>
+</div>
+</nav>
+
+<div class="hero">
+<h1>QuickCart AI Fashion Collection</h1>
+<p>Occasion-based outfit catalog</p>
+</div>
+
+<div class="section">
+<h2>👗 Clothing</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="images/t-shirt.jpg">
+ <h3> Oversized Graphic T-Shirt</h3>
+<button onclick="addToCart('Oversized Graphic Tee',999)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600">
+<h3>High-Waisted Jeans</h3>
+<button onclick="addToCart('High-Waisted Jeans',1299)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/satin top.jpg">
+<h3>Satin Top</h3>
+<button onclick="addToCart('Satin Top',1499)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/bodycon.jpg">
+<h3>Bodycon Dress</h3>
+<button onclick="addToCart('Bodycon Dress',1999)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/saree.jpg">
+<h3>Saree</h3>
+<button onclick="addToCart('Saree',2499)">Add to Cart</button>
+</div>
+</div>
+</div>
+
+<div class="section">
+<h2>💎 Jewelry</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="images/bracelet.avif">
+<h3>Charm Bracelet</h3>
+<button onclick="addToCart('Charm Bracelet',499)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/necklace.webp">
+<h3>Simple Necklace</h3>
+<button onclick="addToCart('Simple Necklace',699)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/pearl.jpg">
+<h3>Pearl Earrings</h3>
+<button onclick="addToCart('Pearl Earrings',899)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=600">
+<h3>Crystal Necklace</h3>
+<button onclick="addToCart('Crystal Necklace',1199)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=600">
+<h3>Kundan Necklace</h3>
+<button onclick="addToCart('Kundan Necklace',1799)">Add to Cart</button>
+</div>
+
+</div>
+</div>
+
+<div class="section">
+<h2>👠 Footwear</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600">
+<h3>White Sneakers</h3>
+<button onclick="addToCart('White Sneakers',1499)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/loafers.jpg">
+<h3>Loafers</h3>
+<button onclick="addToCart('Loafers',1699)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/heels.webp">
+<h3>Block Heels</h3>
+<button onclick="addToCart('Block Heels',1899)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/heels2.jpg">
+<h3>Stiletto Heels</h3>
+<button onclick="addToCart('Stiletto Heels',2299)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="images/heels3.jpg">
+<h3>Embellished Heels</h3>
+<button onclick="addToCart('Embellished Heels',2499)">Add to Cart</button>
+</div>
+</div>
+</div>
+
+<div class="section">
+<h2>👜 Handbags</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600">
+<h3>Tote Bag</h3>
+<button onclick="addToCart('Tote Bag',999)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?w=600">
+<h3>Backpack</h3>
+<button onclick="addToCart('Backpack',1299)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1594223274512-ad4803739b7c?w=600">
+<h3>Mini Sling Bag</h3>
+<button onclick="addToCart('Mini Sling Bag',1499)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600">
+<h3>Clutch Purse</h3>
+<button onclick="addToCart('Clutch Purse',1699)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581605405669-fcdf81165afa?w=600">
+<h3>Potli Bag</h3>
+<button onclick="addToCart('Potli Bag',1999)">Add to Cart</button>
+</div>
+</div>
+</div>
+
+<script>
+function addToCart(name, price){
+
+let products =
+JSON.parse(localStorage.getItem("cartProducts")) || [];
+
+products.push({
+name:name,
+price:price
+});
+
+localStorage.setItem(
+"cartProducts",
+JSON.stringify(products)
+);
+
+alert(name + " added to cart!");
+}
+</script>
+
+</body>
+</html>
